@@ -1,6 +1,12 @@
 venv/
+lib/
+bin/
+include/
+lib64/
+share/
 logs/
 recorded_data/
 __pycache__/
 *.pyc
 .DS_Store
+lyrebird*.deb
