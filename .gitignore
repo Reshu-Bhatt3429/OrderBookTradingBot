@@ -1,0 +1,6 @@
+venv/
+logs/
+recorded_data/
+__pycache__/
+*.pyc
+.DS_Store
